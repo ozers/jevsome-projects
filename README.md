@@ -2,6 +2,8 @@
 
 > Open-source projects that **provably call** Jev, TypeSafe AI's System One model. Every entry links to the line of code that proves it. Browse: [jevsome.ozersubasi.com](https://jevsome.ozersubasi.com)
 
+[![The Jevsome Projects site: every listed project shown with the line of code that proves it calls Jev](assets/site-screenshot.png)](https://jevsome.ozersubasi.com)
+
 **437 verified projects · 2457 more in the JSON · 5,286 search hits examined · refreshed 2026-11-30**
 
 Deliberately short. Jev is days old and the ecosystem is mostly two-day-old experiments; this list starts with what can be shown to be real and grows from there. The bar is the same for every entry, and it is written down.
