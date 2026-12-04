@@ -1,5 +1,8 @@
 # Jevsome Projects
 
+<p align="center">
+  <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome"></a>
+</p>
 > Open-source projects that **provably call** Jev, TypeSafe AI's System One model. Every entry links to the line of code that proves it. Browse: [jevsome.ozersubasi.com](https://jevsome.ozersubasi.com)
 
 [![The Jevsome Projects site: every listed project shown with the line of code that proves it calls Jev](assets/site-screenshot.png)](https://jevsome.ozersubasi.com)
