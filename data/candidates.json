@@ -40171,7 +40171,7 @@
         "query": "keywords:jev"
       }
     ],
-    "lastSeen": "2026-12-14"
+    "lastSeen": "2026-12-16"
   },
   "clickpm/pi-cordis-toolbox": {
     "fullName": "ClickPM/pi-cordis-toolbox",
@@ -41555,7 +41555,7 @@
         "query": "keywords:system-one"
       }
     ],
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-16"
   },
   "oceanbyte/tsai-cli": {
     "fullName": "oceanByte/tsai-cli",
@@ -41659,7 +41659,7 @@
         "query": "keywords:system-one"
       }
     ],
-    "lastSeen": "2026-12-12"
+    "lastSeen": "2026-12-16"
   },
   "sysone-help/sysone": {
     "fullName": "sysone-help/sysone",
@@ -43522,7 +43522,7 @@
         "query": "topic:typesafe-ai"
       }
     ],
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-16"
   },
   "jonessteven/photo-ferret": {
     "fullName": "JonesSteven/photo-ferret",
@@ -44496,7 +44496,7 @@
         "query": "keywords:jev"
       }
     ],
-    "lastSeen": "2026-11-03"
+    "lastSeen": "2026-12-16"
   },
   "cmaintz/jev-tools": {
     "fullName": "CMaintz/jev-tools",
@@ -46002,7 +46002,7 @@
         "query": "keywords:jev"
       }
     ],
-    "lastSeen": "2026-12-14"
+    "lastSeen": "2026-12-16"
   },
   "han-1413141/dsh-jev-thinkout": {
     "fullName": "Han-1413141/dsh-jev-thinkout",
@@ -83660,7 +83660,7 @@
         "query": "keywords:jev"
       }
     ],
-    "lastSeen": "2026-12-14"
+    "lastSeen": "2026-12-16"
   },
   "j-tech-sa/j-decision": {
     "fullName": "J-Tech-sa/J-Decision",
@@ -89092,6 +89092,435 @@
         "weight": 1,
         "url": "https://www.npmjs.com/package/umpirix",
         "query": "keywords:system-one"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "brokeexee/typesaferoutes": {
+    "fullName": "brokeexee/TypesafeRoutes",
+    "firstSeen": "2026-12-05",
+    "lastSeen": "2026-12-04",
+    "sources": [
+      {
+        "signal": "endpoint",
+        "weight": 3,
+        "path": "packages/next-typesafe-url/src/types.d.ts",
+        "url": "https://github.com/R-Olivaw/TypesafeRoutes/blob/a848cd2a49ac0440565640febd7b14097b67fd2c/packages/next-typesafe-url/src/types.d.ts#L1"
+      }
+    ]
+  },
+  "taoszhang/jevagent": {
+    "fullName": "taoszhang/JevAgent",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/taoszhang/JevAgent",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "domattioli/jevin": {
+    "fullName": "domattioli/jevin",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/domattioli/jevin",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "orca-zhang/sonicjev": {
+    "fullName": "orca-zhang/SonicJev",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/orca-zhang/SonicJev",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "whale1510/jev_worldmodel": {
+    "fullName": "whale1510/jev_worldmodel",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/whale1510/jev_worldmodel",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "argo-rua/rua-jev": {
+    "fullName": "Argo-RUA/RUA-JEV",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/Argo-RUA/RUA-JEV",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "cobaltgrid14/jevvel-joke": {
+    "fullName": "cobaltgrid14/jevvel-joke",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/cobaltgrid14/jevvel-joke",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "sh4i-yurei/jev-decision-layer": {
+    "fullName": "sh4i-yurei/jev-decision-layer",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/sh4i-yurei/jev-decision-layer",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "maxtarno/jev-logo-count": {
+    "fullName": "maxtarno/jev-logo-count",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/maxtarno/jev-logo-count",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "cklxx/jev-ops-bench": {
+    "fullName": "cklxx/jev-ops-bench",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/cklxx/jev-ops-bench",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "agent-memory-atlas-archive/avinash-jetwani--jevmem": {
+    "fullName": "agent-memory-atlas-archive/Avinash-jetwani--jevmem",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/agent-memory-atlas-archive/Avinash-jetwani--jevmem",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "ccwq/cli-proxy-jev": {
+    "fullName": "ccwq/cli-proxy-jev",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/ccwq/cli-proxy-jev",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "maxtarno/jev-build-to-find": {
+    "fullName": "maxtarno/jev-build-to-find",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/maxtarno/jev-build-to-find",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "ycruzb/language-detection-using-jev": {
+    "fullName": "ycruzb/language-detection-using-jev",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/ycruzb/language-detection-using-jev",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "jev-27b/jev-27b-desktop": {
+    "fullName": "JEV-27B/JEV-27B-Desktop",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/JEV-27B/JEV-27B-Desktop",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "kulkarnisristi/jev-ad-budget-decision-engine": {
+    "fullName": "KulkarniSristi/jev-ad-budget-decision-engine",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/KulkarniSristi/jev-ad-budget-decision-engine",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "dfolloni82/x-filter": {
+    "fullName": "dfolloni82/x-filter",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/dfolloni82/x-filter",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "rawsab/tailor": {
+    "fullName": "rawsab/tailor",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/rawsab/tailor",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "apartin2/system1-decision-models": {
+    "fullName": "apartin2/system1-decision-models",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/apartin2/system1-decision-models",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "nebanche/feed-sieve": {
+    "fullName": "nebanche/feed-sieve",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/nebanche/feed-sieve",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "aryan757/reteco-semeval2027-1a": {
+    "fullName": "aryan757/RETECO-SemEval2027-1a",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/aryan757/RETECO-SemEval2027-1a",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "cleanstar123/mv-comment-dashboard": {
+    "fullName": "cleanstar123/mv-comment-dashboard",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/cleanstar123/mv-comment-dashboard",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "fjfok/dexter-ux": {
+    "fullName": "fjfok/dexter-ux",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/fjfok/dexter-ux",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "sleep2agi/awesome-decision-models": {
+    "fullName": "sleep2agi/Awesome-Decision-Models",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/sleep2agi/Awesome-Decision-Models",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "shun00200/ai-inquiry-triage": {
+    "fullName": "shun00200/ai-inquiry-triage",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/shun00200/ai-inquiry-triage",
+        "query": "jev created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "ydnba-codes/typesafe-challenge": {
+    "fullName": "ydnba-codes/typesafe-challenge",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/ydnba-codes/typesafe-challenge",
+        "query": "typesafe created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "bilalusuf93/typesafe-demo": {
+    "fullName": "Bilalusuf93/typesafe-demo",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/Bilalusuf93/typesafe-demo",
+        "query": "typesafe created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "hsanjaballi/sqlx": {
+    "fullName": "hsanJaballi/sqlx",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/hsanJaballi/sqlx",
+        "query": "typesafe created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "oneengine-studio/rl_ai_system": {
+    "fullName": "OneEngine-studio/RL_AI_System",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/OneEngine-studio/RL_AI_System",
+        "query": "\"system one\" created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "trsdn/mcp-server-edge": {
+    "fullName": "trsdn/mcp-server-edge",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "recent",
+        "weight": 1,
+        "url": "https://github.com/trsdn/mcp-server-edge",
+        "query": "\"system one\" created:>=2026-12-09"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "hamzaahmadaslam/commit-changelog": {
+    "fullName": "hamzaahmadaslam/commit-changelog",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "npm",
+        "weight": 1,
+        "url": "https://www.npmjs.com/package/@hamzaahmadaslam/commit-changelog",
+        "query": "keywords:jev"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "houjallen/easbot": {
+    "fullName": "houjallen/easbot",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "npm",
+        "weight": 1,
+        "url": "https://www.npmjs.com/package/@easbot/decision",
+        "query": "keywords:system-one"
+      }
+    ],
+    "lastSeen": "2026-12-16"
+  },
+  "eliot5566/paper-radar": {
+    "fullName": "Eliot5566/paper-radar",
+    "firstSeen": "2026-12-16",
+    "sources": [
+      {
+        "signal": "topic",
+        "weight": 1,
+        "url": "https://github.com/Eliot5566/paper-radar",
+        "query": "topic:system-one"
       }
     ],
     "lastSeen": "2026-12-16"
