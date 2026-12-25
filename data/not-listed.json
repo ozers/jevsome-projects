@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:40:28.885Z",
+  "generatedAt": "2026-12-25T11:40:53.158Z",
   "note": "Search hits that are not on the list, and why. \"unverified\" means no line of code calling Jev was found — most were never Jev projects, some are and will be picked up. \"excluded\" means proof was found but the repository is not a project built on Jev.",
   "unverified": [
     {
@@ -883,10 +883,6 @@
       "reason": "only a api-key mention (AGENTS.md), no call in code"
     },
     {
-      "repo": "babaksongdo/clef-spam-detection",
-      "reason": "no line of code found that calls Jev"
-    },
-    {
       "repo": "babay868585-blip/2026",
       "reason": "no line of code found that calls Jev"
     },
@@ -1187,6 +1183,10 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "camilothomas/jev-runway",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "can1357/oh-my-pi",
       "reason": "only a api-key mention (docs/provider-quirks.md), no call in code"
     },
@@ -1240,10 +1240,6 @@
     },
     {
       "repo": "cedricbouffard/rjev",
-      "reason": "no line of code found that calls Jev"
-    },
-    {
-      "repo": "Cernanto/cernanto",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -1643,6 +1639,10 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "damianricobelli/anyseo",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "Daniel-Zec/cake-design-task",
       "reason": "no line of code found that calls Jev"
     },
@@ -1884,6 +1884,10 @@
     },
     {
       "repo": "dirnbauer/typo3-powermail-studio",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
+      "repo": "disafronov/openclaw-provider_opencode-decision",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -2387,6 +2391,10 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "feralcloudshaft/onlrys",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "fghdhtfdu/JEV-AI-",
       "reason": "no line of code found that calls Jev"
     },
@@ -2436,10 +2444,6 @@
     },
     {
       "repo": "flov-ai/snake-arena",
-      "reason": "no line of code found that calls Jev"
-    },
-    {
-      "repo": "flufry/Jev-as-Controller",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -2760,6 +2764,10 @@
     },
     {
       "repo": "Gowthamprakashm/system-one-ai-jev-java",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
+      "repo": "Grabesss/odev7-refleks-katmani",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -3231,6 +3239,10 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "inclusionAI/cyber-jev-bench",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "Incluwin/BotStory",
       "reason": "no line of code found that calls Jev"
     },
@@ -3344,6 +3356,10 @@
     },
     {
       "repo": "irr/s1z-irrlab",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
+      "repo": "irr/seb-9",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -3603,6 +3619,10 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "Jennifer249/jev-ai-guide",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "JenniferTantely/jen-cv-automation",
       "reason": "no line of code found that calls Jev"
     },
@@ -3775,6 +3795,10 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "jeviteshharanadh/jeviteshhharanadh",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "jevkennedyAi/JevonKennedy_Website",
       "reason": "no line of code found that calls Jev"
     },
@@ -3839,6 +3863,10 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "jevticaleksa1999/jevticaleksa1999",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "Jevtx/Jevtx",
       "reason": "no line of code found that calls Jev"
     },
@@ -3899,7 +3927,7 @@
       "reason": "no line of code found that calls Jev"
     },
     {
-      "repo": "Jingwei-dev99/MiniSkydive-Jev",
+      "repo": "Jingwei-dev99/Dashou",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -3948,6 +3976,10 @@
     },
     {
       "repo": "jmagly/aiwg",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
+      "repo": "jmanhype/jevmax-anime-studio",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -4232,6 +4264,10 @@
     },
     {
       "repo": "kattakath/.github",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
+      "repo": "Kaushal0830/jevlet",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -5091,10 +5127,6 @@
       "reason": "no line of code found that calls Jev"
     },
     {
-      "repo": "mazzdevs/final-review-bot",
-      "reason": "no line of code found that calls Jev"
-    },
-    {
       "repo": "mblode/icons",
       "reason": "only a sdk-import mention (apps/docs/lib/icon-semantic-search.ts), no call in code"
     },
@@ -5472,6 +5504,10 @@
     },
     {
       "repo": "mraad/duckdb-jev-spatial",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
+      "repo": "mraburke64/clef-spam-detection",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -6843,6 +6879,14 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "Ryanmitchell-web3/clef-spam-detection",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
+      "repo": "Ryanmitchell-web3/clef-spam-detection",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "ryanolson/roundhouse",
       "reason": "no line of code found that calls Jev"
     },
@@ -7515,10 +7559,6 @@
       "reason": "no line of code found that calls Jev"
     },
     {
-      "repo": "Spirittocrack/sskjvr",
-      "reason": "no line of code found that calls Jev"
-    },
-    {
       "repo": "spock-oss/sel",
       "reason": "no line of code found that calls Jev"
     },
@@ -7556,6 +7596,10 @@
     },
     {
       "repo": "srivaishnavi2028/Jevshield_project1",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
+      "repo": "SSB-Coder/DWSP",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -8608,7 +8652,7 @@
     },
     {
       "repo": "walidboulanouar/awesome-jev-use-cases",
-      "reason": "no line of code found that calls Jev"
+      "reason": "only a api-call mention (README.md), no call in code"
     },
     {
       "repo": "walsykerem/walsy-system1",
@@ -10090,6 +10134,10 @@
     },
     {
       "repo": "fernandoarslan21/quicksilver",
+      "reason": "repository no longer reachable"
+    },
+    {
+      "repo": "flufry/Jev-as-Controller",
       "reason": "repository no longer reachable"
     },
     {
