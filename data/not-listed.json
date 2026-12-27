@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:08:15.013Z",
+  "generatedAt": "2026-12-27T11:20:05.723Z",
   "note": "Search hits that are not on the list, and why. \"unverified\" means no line of code calling Jev was found — most were never Jev projects, some are and will be picked up. \"excluded\" means proof was found but the repository is not a project built on Jev.",
   "unverified": [
     {
@@ -432,10 +432,6 @@
     },
     {
       "repo": "Almefty/astronomy-monitor",
-      "reason": "no line of code found that calls Jev"
-    },
-    {
-      "repo": "almeidagiovani-ux/daimon-os",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -900,10 +896,6 @@
     },
     {
       "repo": "Baby-sitting78/jeveuxtravailleraveclespetits.",
-      "reason": "no line of code found that calls Jev"
-    },
-    {
-      "repo": "BackerVacuum/kjmcdg",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -2059,6 +2051,10 @@
       "reason": "only a sdk-import mention (docs/clients.md), no call in code"
     },
     {
+      "repo": "dvlpFDSkmr/think-in-code",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "dwmkerr/spaceinvaders",
       "reason": "no line of code found that calls Jev"
     },
@@ -3135,6 +3131,10 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "huntersenseirope/nrojny",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "huntersenseirope/xlfjdi",
       "reason": "no line of code found that calls Jev"
     },
@@ -3527,6 +3527,10 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "Jasjeet-Singh-S/JEV_from_scratch",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "jasonjche/gmail-decision-filter",
       "reason": "no line of code found that calls Jev"
     },
@@ -3728,6 +3732,10 @@
     },
     {
       "repo": "jevansinternational/jevansinternational",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
+      "repo": "jevansman/jevansman.github.io",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -4491,6 +4499,10 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "kslive/strix-halo-tp",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "ktorenz/arcade-system",
       "reason": "no line of code found that calls Jev"
     },
@@ -5007,6 +5019,10 @@
       "reason": "only a api-key mention (.env.example), no call in code"
     },
     {
+      "repo": "male99a99-cyber/Jevera",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "malevrigns/agent-jev",
       "reason": "no line of code found that calls Jev"
     },
@@ -5308,6 +5324,10 @@
     },
     {
       "repo": "miguelcotrinaia/decision-models-jev-gemini",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
+      "repo": "mikemoegling/omarchy-guide-plugin",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -5832,10 +5852,6 @@
     },
     {
       "repo": "nico-martin/open-jev",
-      "reason": "no line of code found that calls Jev"
-    },
-    {
-      "repo": "nico0695/tabspot-jev-test",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -6763,6 +6779,10 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "rishi-raj-jain/neon-ai-gateway-proxy-redaction-guardrails",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "Rizkiakbar00010/kestrel-reach-2-makefun",
       "reason": "no line of code found that calls Jev"
     },
@@ -7280,6 +7300,10 @@
     },
     {
       "repo": "sgyaqing/verdict",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
+      "repo": "shabdvyas/mathlab-linear-equation-solver",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -8167,6 +8191,10 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "TokenRhythm/jev-router",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "TokenService/decision-model",
       "reason": "no line of code found that calls Jev"
     },
@@ -8188,6 +8216,10 @@
     },
     {
       "repo": "TongLi0406/Jev",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
+      "repo": "tonicatOWO/jev-spark-win-teacher-node",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -8548,6 +8580,10 @@
     },
     {
       "repo": "venkatramanans-72/typesafe-ai-decision-engine",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
+      "repo": "venuspcs/unified-release-system",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -9071,6 +9107,10 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "Yaw-archive/jeva-investor",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "ybshankar010/jev_finetuning",
       "reason": "no line of code found that calls Jev"
     },
@@ -9243,6 +9283,10 @@
       "reason": "no line of code found that calls Jev"
     },
     {
+      "repo": "zarghuna-byte/JevCity-Autonomous-Decision-Intelligence",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
       "repo": "Zayan-droid/Jev",
       "reason": "no line of code found that calls Jev"
     },
@@ -9288,6 +9332,10 @@
     },
     {
       "repo": "zhangyf502-coder/jev-",
+      "reason": "no line of code found that calls Jev"
+    },
+    {
+      "repo": "zhangzhaorui21/jev",
       "reason": "no line of code found that calls Jev"
     },
     {
@@ -9396,6 +9444,18 @@
     }
   ],
   "excluded": [
+    {
+      "repo": "00qq6868-del/ai-prompt-generator",
+      "reason": "repository no longer reachable"
+    },
+    {
+      "repo": "0x4272616E646F6E/decision-waf",
+      "reason": "repository no longer reachable"
+    },
+    {
+      "repo": "0x4272616E646F6E/decision-waf",
+      "reason": "repository no longer reachable"
+    },
     {
       "repo": "0xlearner/chromint-llamaindex",
       "reason": "repository no longer reachable"
@@ -9706,6 +9766,10 @@
     },
     {
       "repo": "Bachd22/quicksilver",
+      "reason": "repository no longer reachable"
+    },
+    {
+      "repo": "BackerVacuum/kjmcdg",
       "reason": "repository no longer reachable"
     },
     {
@@ -11950,6 +12014,10 @@
     },
     {
       "repo": "TGalioAutomation/antigravity-software-company",
+      "reason": "repository no longer reachable"
+    },
+    {
+      "repo": "The-Little-AI-Company/callout",
       "reason": "repository no longer reachable"
     },
     {
